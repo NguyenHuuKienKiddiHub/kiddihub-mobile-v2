@@ -1,0 +1,26 @@
+{
+  "common": {
+    "appName": "KiddiHub",
+    "loading": "Loading...",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "auth": {
+    "login": "Log in",
+    "phone": "Phone number",
+    "password": "Password"
+  },
+  "tabs": {
+    "messages": "Messages",
+    "inbox": "Inbox",
+    "notifications": "Notifications",
+    "account": "Account"
+  },
+  "call": {
+    "incoming": "Incoming call",
+    "calling": "Calling...",
+    "connected": "Connected",
+    "end": "End"
+  }
+}

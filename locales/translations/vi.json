@@ -1,0 +1,26 @@
+{
+  "common": {
+    "appName": "KiddiHub",
+    "loading": "Đang tải...",
+    "retry": "Thử lại",
+    "cancel": "Huỷ",
+    "confirm": "Xác nhận"
+  },
+  "auth": {
+    "login": "Đăng nhập",
+    "phone": "Số điện thoại",
+    "password": "Mật khẩu"
+  },
+  "tabs": {
+    "messages": "Tin nhắn",
+    "inbox": "Hộp thư",
+    "notifications": "Thông báo",
+    "account": "Tài khoản"
+  },
+  "call": {
+    "incoming": "Cuộc gọi đến",
+    "calling": "Đang gọi...",
+    "connected": "Đã kết nối",
+    "end": "Kết thúc"
+  }
+}
